@@ -1,0 +1,3 @@
+# Relevance
+The industry is working towards improving real-time raytracing in 3D. 3D real-time ray tracing has of course been applied on a vew games. Before applying it on games, Ray tracing was already used in offline rendering for, for example, movies.
+I have not yet found a 2D ray tracer with the same application. Raycasting has been done in 2D for player view, or to find the area which a light would light up, but it has not been applied for actual dynamic lighting and/or global illumination. Because more games are being equipped with a ray traced renderer, it becomes more relevent to work with it in any way, and to find optimizations.
